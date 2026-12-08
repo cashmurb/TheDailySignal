@@ -1,0 +1,29 @@
+lookback_days: 7
+pubmed_date_type: edat
+arxiv_date_type: submittedDate
+initial_sample_size: 5
+pubmed:
+  adaptive_dbs: ("deep brain stimulation"[tiab] OR neuromodulation[tiab] OR neurostimulation[tiab])
+    AND ("closed-loop"[tiab] OR adaptive[tiab] OR responsive[tiab])
+  bci_decoding: ("brain-computer interface"[tiab] OR "brain-machine interface"[tiab]
+    OR "neural decoding"[tiab] OR "motor imagery"[tiab])
+  electrophysiology: (EEG[tiab] OR ECoG[tiab] OR "local field potential"[tiab]) AND
+    (decoding[tiab] OR "signal processing"[tiab] OR "real-time"[tiab])
+  computational_neuroscience: ("computational neuroscience"[tiab] OR "neural dynamics"[tiab]
+    OR "neural coding"[tiab])
+  neurochemical_sensing: (neurotransmitter[tiab] OR dopamine[tiab]) AND (biosensor[tiab]
+    OR sensing[tiab] OR electrochemical[tiab])
+  biomedical_sensors: (biosensor[tiab] OR bioelectronics[tiab] OR "implantable sensor"[tiab]
+    OR "wearable sensor"[tiab]) AND (monitoring[tiab] OR wireless[tiab] OR implantable[tiab])
+  biotech: ("synthetic biology"[tiab] OR "protein design"[tiab] OR "genome editing"[tiab]
+    OR "computational biology"[tiab] OR "bioelectronic medicine"[tiab])
+arxiv:
+  ml_foundations: (cat:cs.LG OR cat:stat.ML OR cat:cs.AI) AND (abs:"learning theory"
+    OR abs:generalization OR abs:"representation learning" OR abs:optimization)
+  ml_methods: (cat:cs.LG OR cat:cs.AI OR cat:cs.CL) AND (abs:"reinforcement learning"
+    OR abs:reasoning OR abs:interpretability OR abs:"online learning" OR abs:"uncertainty
+    estimation")
+  neural_computation: (cat:q-bio.NC OR cat:eess.SP) AND (abs:"neural decoding" OR
+    abs:"neural dynamics" OR abs:"brain computer interface")
+  mlops: (cat:cs.SE OR cat:cs.DC OR cat:cs.LG) AND (abs:MLOps OR abs:"model serving"
+    OR abs:"inference optimization" OR abs:"model monitoring")

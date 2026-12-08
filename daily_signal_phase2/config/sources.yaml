@@ -1,0 +1,375 @@
+version: 1.0-rc3
+additional_substack_authors: deferred
+sources:
+- id: s01
+  name: Paul Graham
+  topic: essays
+  method: rss
+  url: https://www.paulgraham.com/
+  evidence_status: candidate
+  live_status: failed
+  enabled: false
+  archive: true
+  feed_url: https://www.aaronsw.com/2002/feeds/pgessays.rss
+  schedule: daily
+  foundational_only: true
+- id: s02
+  name: Michael Nielsen
+  topic: essays
+  method: discover
+  url: https://michaelnotebook.com/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: true
+  schedule: daily
+  foundational_only: true
+- id: s03
+  name: Ralph Ammer
+  topic: essays
+  method: discover
+  url: https://ralphammer.com/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: true
+  schedule: daily
+  foundational_only: true
+- id: s04
+  name: Journal of Neural Engineering
+  topic: neurotechnology
+  method: pubmed_journal
+  url: https://iopscience.iop.org/journal/1741-2552
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  query: '"J Neural Eng"[jour]'
+  schedule: daily
+- id: s05
+  name: IEEE TNSRE
+  topic: neurotechnology
+  method: pubmed_journal
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7333
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  query: '"IEEE Trans Neural Syst Rehabil Eng"[jour]'
+  schedule: daily
+- id: s06
+  name: Brain Stimulation
+  topic: neurotechnology
+  method: pubmed_journal
+  url: https://www.brainstimjrnl.com/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  query: '"Brain Stimul"[jour]'
+  schedule: daily
+- id: s07
+  name: Movement Disorders
+  topic: neurotechnology
+  method: pubmed_journal
+  url: https://movementdisorders.onlinelibrary.wiley.com/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  query: '"Mov Disord"[jour]'
+  schedule: daily
+- id: s08
+  name: Nature Biomedical Engineering
+  topic: biotech
+  method: pubmed_journal
+  url: https://www.nature.com/natbiomedeng/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  query: '"Nat Biomed Eng"[jour]'
+  schedule: daily
+- id: s09
+  name: Nature Neuroscience
+  topic: neurotechnology
+  method: rss
+  url: https://www.nature.com/neuro/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://www.nature.com/neuro.rss
+  schedule: daily
+- id: s10
+  name: NeurIPS Proceedings
+  topic: ai_ml
+  method: index
+  url: https://proceedings.neurips.cc/
+  evidence_status: custom
+  live_status: adapter_pending
+  enabled: false
+  archive: false
+  schedule: weekly
+- id: s11
+  name: ICML via PMLR
+  topic: ai_ml
+  method: index
+  url: https://proceedings.mlr.press/
+  evidence_status: custom
+  live_status: adapter_pending
+  enabled: false
+  archive: false
+  schedule: weekly
+- id: s12
+  name: JMLR
+  topic: ai_ml
+  method: rss
+  url: https://www.jmlr.org/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://www.jmlr.org/jmlr.xml
+  schedule: daily
+- id: s13
+  name: TMLR
+  topic: ai_ml
+  method: openreview
+  url: https://openreview.net/group?id=TMLR
+  evidence_status: custom
+  live_status: adapter_pending
+  enabled: false
+  archive: false
+  schedule: daily
+- id: s14
+  name: Chip Huyen
+  topic: devops_mlops
+  method: rss
+  url: https://huyenchip.com/blog/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://huyenchip.com/feed.xml
+  schedule: daily
+  foundational_only: true
+- id: s15
+  name: Eugene Yan
+  topic: devops_mlops
+  method: rss
+  url: https://eugeneyan.com/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://eugeneyan.com/rss/
+  schedule: daily
+  foundational_only: true
+- id: s16
+  name: Martin Fowler
+  topic: devops_mlops
+  method: rss
+  url: https://martinfowler.com/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://martinfowler.com/feed.atom
+  schedule: daily
+  foundational_only: true
+- id: s17
+  name: Google SRE
+  topic: devops_mlops
+  method: archive
+  url: https://sre.google/
+  evidence_status: custom
+  live_status: adapter_pending
+  enabled: false
+  archive: true
+  schedule: manual
+  foundational_only: true
+- id: s18
+  name: MLOps Community
+  topic: devops_mlops
+  method: discover
+  url: https://mlops.community/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: false
+  schedule: daily
+- id: s19
+  name: The Batch
+  topic: ai_ml
+  method: index
+  url: https://www.deeplearning.ai/the-batch/
+  evidence_status: custom
+  live_status: adapter_pending
+  enabled: false
+  archive: false
+  schedule: weekly
+- id: s20
+  name: Import AI
+  topic: ai_ml
+  method: rss
+  url: https://importai.substack.com/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://importai.substack.com/feed
+  schedule: daily
+- id: s21
+  name: MIT Technology Review
+  topic: ai_ml
+  method: rss
+  url: https://www.technologyreview.com/topic/artificial-intelligence/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+  schedule: daily
+- id: s22
+  name: Hugging Face Blog
+  topic: ai_ml
+  method: rss
+  url: https://huggingface.co/blog
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://huggingface.co/blog/feed.xml
+  schedule: daily
+- id: s23
+  name: Lilian Weng
+  topic: ai_ml
+  method: rss
+  url: https://lilianweng.github.io/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://lilianweng.github.io/index.xml
+  schedule: daily
+  foundational_only: true
+- id: s24
+  name: Andrej Karpathy
+  topic: ai_ml
+  method: discover
+  url: https://karpathy.github.io/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: true
+  schedule: daily
+  foundational_only: true
+- id: s25
+  name: Distill
+  topic: ai_ml
+  method: archive
+  url: https://distill.pub/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://distill.pub/rss.xml
+  schedule: daily
+  foundational_only: true
+- id: s26
+  name: Sebastian Raschka
+  topic: ai_ml
+  method: rss
+  url: https://magazine.sebastianraschka.com/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: true
+  feed_url: https://magazine.sebastianraschka.com/feed
+  schedule: daily
+  foundational_only: true
+- id: s27
+  name: Christopher Olah
+  topic: ai_ml
+  method: discover
+  url: https://colah.github.io/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: true
+  schedule: daily
+  foundational_only: true
+- id: s28
+  name: IEEE Spectrum Biomedical
+  topic: biotech
+  method: discover
+  url: https://spectrum.ieee.org/topic/biomedical/
+  evidence_status: candidate
+  live_status: response_received
+  enabled: false
+  archive: false
+  schedule: daily
+- id: s29
+  name: Nature Biotechnology
+  topic: biotech
+  method: rss
+  url: https://www.nature.com/nbt/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://www.nature.com/nbt.rss
+  schedule: daily
+- id: s30
+  name: The Scientist
+  topic: biotech
+  method: discover
+  url: https://www.the-scientist.com/rss
+  evidence_status: documented
+  live_status: failed
+  enabled: false
+  archive: false
+  schedule: daily
+- id: s31
+  name: MedTech Dive
+  topic: biotech
+  method: rss
+  url: https://www.medtechdive.com/
+  evidence_status: candidate
+  live_status: response_verified
+  enabled: true
+  archive: false
+  feed_url: https://www.medtechdive.com/feeds/news/
+  schedule: daily
+- id: s32
+  name: Fierce Biotech
+  topic: biotech
+  method: rss
+  url: https://www.fiercebiotech.com/
+  evidence_status: candidate
+  live_status: failed
+  enabled: false
+  archive: false
+  feed_url: https://www.fiercebiotech.com/rss/xml
+  schedule: daily
+- id: s33
+  name: PubMed E-utilities
+  topic: multidisciplinary
+  method: pubmed
+  url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  schedule: daily
+- id: s34
+  name: arXiv API
+  topic: multidisciplinary
+  method: arxiv
+  url: https://export.arxiv.org/api/query
+  evidence_status: documented
+  live_status: response_verified
+  enabled: true
+  archive: false
+  schedule: daily
