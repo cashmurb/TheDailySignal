@@ -1,0 +1,13 @@
+version: '4.2.1'
+limit: 20
+exploration_fraction: 0.25
+max_evidence_age_days: 30
+thresholds:
+  percentile: 0.90
+  fwci: 2.0
+  rcr: 2.0
+topics:
+  - neurotechnology
+  - biotech
+  - ai_ml
+  - devops_mlops
