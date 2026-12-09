@@ -1,0 +1,40 @@
+version: 1
+minimum_age_years: 3
+results_per_route: 5
+queries:
+  - id: adaptive_dbs
+    topic: neurotechnology
+    search: '"deep brain stimulation" AND (adaptive OR "closed loop")'
+  - id: bci_decoding
+    topic: neurotechnology
+    search: '"brain computer interface" OR "brain machine interface" OR "neural decoding"'
+  - id: electrophysiology
+    topic: neurotechnology
+    search: '(EEG OR ECoG OR "local field potential") AND ("signal processing" OR decoding)'
+  - id: neural_computation
+    topic: neurotechnology
+    search: '"neural coding" OR "computational neuroscience" OR "neural dynamics"'
+  - id: neurochemical_sensing
+    topic: neurotechnology
+    search: '(dopamine OR neurotransmitter) AND (biosensor OR electrochemical)'
+  - id: biomedical_sensors
+    topic: biotech
+    search: 'biosensors OR bioelectronics OR "implantable sensors"'
+  - id: biotechnology
+    topic: biotech
+    search: '"synthetic biology" OR "genome editing" OR "protein design"'
+  - id: biomedical_imaging
+    topic: biotech
+    search: '"medical image segmentation" OR "biomedical imaging"'
+  - id: ml_foundations
+    topic: ai_ml
+    search: '"deep learning" OR "representation learning" OR "statistical learning theory"'
+  - id: ml_methods
+    topic: ai_ml
+    search: '"reinforcement learning" OR "attention mechanism" OR "neural network interpretability"'
+  - id: mlops
+    topic: devops_mlops
+    search: '"machine learning systems" OR "model serving" OR MLOps'
+  - id: devops
+    topic: devops_mlops
+    search: '"continuous delivery" OR "continuous integration" OR "site reliability engineering"'
